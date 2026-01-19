@@ -1,0 +1,12 @@
+Date,Transaction type,Amount,Category,Description
+2025-12-05 18:41,Income,25000.0,Salary,Work
+2025-12-05 18:41,Expense,1700.0,Bills,Electric Bill
+2025-12-05 18:42,Expense,2000.0,Bills,Water Bill
+2025-12-07 16:39,Income,2500.0,Salary,Work
+2025-12-07 16:40,Expense,2300.0,Entertainment,Steam game
+2025-12-10 15:17,Income,10000.0,Salary,Bonus
+2025-12-19 16:47,Expense,200.0,Food,
+2026-01-19 12:26,Income,15000.0,Salary,Salary
+2026-01-19 12:32,Income,15000.0,Salary,Salary
+2026-01-19 12:36,Income,15000.0,Salary,Salary
+2026-01-19 12:43,Income,15000.0,Salary,Salary
